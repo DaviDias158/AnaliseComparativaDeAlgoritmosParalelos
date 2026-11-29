@@ -8,7 +8,7 @@
 
 **Professor(a):** Me Izequiel Norões
 
-**Repositório GitHub:** link
+**Repositório GitHub:** [Link](https://github.com/DaviDias158/AnaliseComparativaDeAlgoritmosParalelos)
 
 
 ## Resumo
